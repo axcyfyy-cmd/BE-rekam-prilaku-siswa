@@ -13,29 +13,8 @@ export class GuruRequest {
   })
   nip: string;
 
-  @ApiProperty({
-    type: String,
-    description: 'Status ID',
-  })
-  statusId: string;
-
-  @ApiProperty({
-    type: String,
-    description: 'Jabatan ID',
-  })
-  jabatanId: string;
-
-  @ApiProperty({
-    type: String,
-    description: 'Golongan ID',
-  })
-  golonganId: string;
-
-  @ApiProperty({
-    type: String,
-    description: 'Agama ID',
-  })
-  agamaId: string;
+  
+  
 
   @ApiProperty({
     type: String,
